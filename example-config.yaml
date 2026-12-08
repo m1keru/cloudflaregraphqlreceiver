@@ -1,10 +1,10 @@
-# Example OpenTelemetry Collector configuration using cloudflarereceiver.
+# Example OpenTelemetry Collector configuration using cloudflaregraphqlreceiver.
 #
 # Build a custom collector binary that includes this receiver
 # (e.g. via ocb / opentelemetry-collector-builder), then run it with this config.
 
 receivers:
-  cloudflarereceiver:
+  cloudflaregraphqlreceiver:
     # Cloudflare GraphQL Analytics API endpoint (default shown below)
     endpoint: https://api.cloudflare.com/client/v4/graphql
 
@@ -55,6 +55,6 @@ exporters:
 service:
   pipelines:
     metrics:
-      receivers: [cloudflarereceiver]
+      receivers: [cloudflaregraphqlreceiver]
       processors: [batch]
       exporters: [prometheus]

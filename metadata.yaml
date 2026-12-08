@@ -1,4 +1,4 @@
-type: cloudflarereceiver
+type: cloudflaregraphqlreceiver
 scope_name: otelcol/cloudflarereceiver
 
 status:
