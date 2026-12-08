@@ -21,15 +21,15 @@ All metrics are gauges covering the previous full UTC day (midnight-to-midnight 
 
 ## Requirements
 
-- Go 1.25+
-- [OpenTelemetry Collector Builder (ocb)](https://github.com/open-telemetry/opentelemetry-collector/tree/main/cmd/builder) v0.148.0
+- Go 1.26+
+- [OpenTelemetry Collector Builder (ocb)](https://github.com/open-telemetry/opentelemetry-collector/tree/main/cmd/builder) v0.166.0
 
 ## Building
 
 ### 1. Install ocb
 
 ```bash
-go install go.opentelemetry.io/collector/cmd/builder@v0.148.0
+go install go.opentelemetry.io/collector/cmd/builder@v0.166.0
 ```
 
 ### 2. Build the collector binary
